@@ -24,7 +24,19 @@ $materials->map(function($m) { return $m->length(); });
 $materials->map($m ==> $m->length());
 ```
 
+## Typing
+
+As in function expressions, parameters can be typed:
+
+```php
+$connect= (Uri $uri) ==> new HttpConnection($uri);
+```
+
+## Capturing
+
+Unlike function expressions, variables from the enclosing scope are automatically captured. Note that all variables are captured by value. If you wish to capture by reference, you'll need to use a function expression.
+
 ## See also
 
-* [Hack lambdas](https://docs.hhvm.com/hack/operators/lambda)
+* Hack lambdas: [The ==> operator](https://docs.hhvm.com/hack/operators/lambda) and [introduction](https://docs.hhvm.com/hack/lambdas/introduction)
 * [PHP RFC: Arrow functions](https://wiki.php.net/rfc/arrow_functions)
