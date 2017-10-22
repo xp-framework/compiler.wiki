@@ -1,4 +1,20 @@
-XP Compiler supports a rich type system which allows specifying a variety of types ontop of what PHP supports.
+XP Compiler supports a rich type system which allows specifying a variety of types ontop of what PHP supports. Types can be used on function and method parameters, their return value, and on properties. Types of local variables are inferred!
+
+```php
+class Person {
+  private int $id;
+  private string $name;
+
+  public function __construct(int $id, string $name) {
+    $this->id= $id;
+    $this->name= $name;
+  }
+
+  public function name(): string {
+    return $this->name;
+  }
+}
+```
 
 ## Primitives
 
@@ -24,9 +40,9 @@ See also https://wiki.php.net/rfc/void_return_type
 XP Compiler supports the generic `callable` as well as more specific function types:
 
 ```php
-(function(int): string)          // A function that takes an int and returns a string
-(function(string, string): int)  // A function that takes two strings and returns an int (think strcmp)
-(function(): void)               // A function that takes no arguments and does not return anything
+(function(int): string)          // Takes an int and returns a string
+(function(string, string): int)  // Takes two strings and returns an int (think strcmp)
+(function(): void)               // Takes no arguments and does not return anything
 ```
 
 See also https://docs.hhvm.com/hack/callables/introduction
