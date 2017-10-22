@@ -1,5 +1,3 @@
-# Arrow functions
-
 Arrow functions are shorter than function expressions and automatically capture variables from the containing scope without the need for an explicit `use` clause.
 
 ## Basic syntax
