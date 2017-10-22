@@ -63,6 +63,8 @@ class Users {
 }
 ```
 
+See also https://wiki.php.net/rfc/union_types
+
 ## Iteration
 
 The special type `iterable` specifies anything which can be used inside the `foreach` statement: arrays, maps, objects implementing the `Iterator` or `IteratorAggregate` interfaces and generators.
