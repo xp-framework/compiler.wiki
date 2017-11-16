@@ -29,6 +29,8 @@ $b= (bool)1;  // true
 
 The generic `array` is supported as well as `array<int>` (a zero-base list of integers) and `array<string, int>` (a map with string keys and integer values).
 
+See also https://wiki.php.net/rfc/generic-arrays
+
 ## Void
 
 Functions and methods may declare they do not return anything by specifying their return type as `void`.
