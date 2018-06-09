@@ -34,8 +34,12 @@ The value inside an annotation can be any of the following:
 
 ## Further reading
 
-https://github.com/xp-framework/rfc/issues/16
-https://github.com/xp-framework/rfc/issues/218
-https://docs.hhvm.com/hack/attributes/introduction
-https://wiki.php.net/rfc/simple-annotations (Draft)
-https://wiki.php.net/rfc/attributes (Declined)
+### XP RFCs:
+
+* https://github.com/xp-framework/rfc/issues/16 (Original XP annotations RFC)
+* https://github.com/xp-framework/rfc/issues/218 (Parameter annotations)
+
+### PHP RFC:
+
+* https://wiki.php.net/rfc/simple-annotations (Draft)
+* https://wiki.php.net/rfc/attributes (Declined)
