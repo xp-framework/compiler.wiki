@@ -191,3 +191,12 @@ Consistent with short array syntax, you can now also use a shorter form of `list
 ```
 
 This was [introduced in PHP 7.1](https://wiki.php.net/rfc/short_list_syntax) and will be rewritten in older PHP versions.
+
+
+* * * 
+
+## Implementation status
+
+Some features from newer PHP versions as well as Hack language are still missing. The goal, however, is to have all features implemented - with the exception of where Hack's direction conflicts with PHP!
+
+An overview can be seen [on this Wiki page](https://github.com/xp-framework/compiler/wiki/Implementation-status)
