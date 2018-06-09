@@ -15,6 +15,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) |
+| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement)|
 
 ### Types
 
@@ -80,3 +81,15 @@ class Connection {
 ```
 
 This feature comes from [Hack language](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion)
+
+### Using statement
+
+Another HHVM / Hack feature supported by XP Compiler is the `using` statement. You might know this from C#, or as "try with resources" from Java:
+
+```php
+using ($c= new Connection($url)) {
+  // Do things with connection
+} // $c->close() called automatically
+```
+
+See [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction) for details.
