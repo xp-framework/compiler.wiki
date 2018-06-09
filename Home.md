@@ -15,7 +15,8 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) |
-| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement)|
+| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) |
+| [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) |
 
 ### Types
 
@@ -93,3 +94,13 @@ using ($c= new Connection($url)) {
 ```
 
 See [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction) for details.
+
+### Null-safe instance operator
+
+Null handling can be tedious. XP Compiler supports the `?->` operator, which accesses instance members like `->`, but only if the expression on the left-hand side is not null.
+
+```php
+$name= $list->first()?->name() ?? '(no name)';
+```
+
+See also the [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe) documentation.
