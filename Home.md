@@ -16,7 +16,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | [New dereferencing without braces](https://github.com/xp-framework/compiler/wiki#new-dereferencing-without-braces) |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | [Multiple catches](https://github.com/xp-framework/compiler/wiki#multiple-catches) |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
-| [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | |
+| [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | [Short list syntax](https://github.com/xp-framework/compiler/wiki#short-list-syntax) |
 
 ### Types
 
@@ -181,3 +181,13 @@ class FixtureTest extends TestCase {
 ```
 
 See https://wiki.php.net/rfc/class_const_visibility
+
+### Short list syntax
+
+Consistent with short array syntax, you can now also use a shorter form of `list()`:
+
+```php
+[$localpart, $domain]= explode('@', $mail);
+```
+
+This was [introduced in PHP 7.1](https://wiki.php.net/rfc/short_list_syntax) and will be rewritten in older PHP versions.
