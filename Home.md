@@ -14,7 +14,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | [Anonymous classes](https://github.com/xp-framework/compiler/wiki#anonymous-classes) |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | [New dereferencing without braces](https://github.com/xp-framework/compiler/wiki#new-dereferencing-without-braces) |
-| [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | |
+| [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | [Multiple catches](https://github.com/xp-framework/compiler/wiki#multiple-catches) |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | |
 
@@ -153,3 +153,17 @@ $string= new Date()->toString();
 
 Of course, surrounding it with braces also works!
 
+### Multiple catches
+
+Sometimes, it is necessary to handle unrelated exceptions in the same manner:
+
+```php
+try {
+  // ...
+} catch (IllegalArgumentException | FormatException $e) {
+  $log->warn($e);
+  // ...
+}
+```
+
+This [PHP 7.1 feature](https://wiki.php.net/rfc/multiple-catch) is simulated on PHP 7.0 and PHP 5.6
