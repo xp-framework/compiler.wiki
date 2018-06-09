@@ -28,6 +28,14 @@ function cookies(string $header): array<Cookie> {
 }
 ```
 
+On top of this, [property type hints](https://wiki.php.net/rfc/property_type_hints) are supported:
+
+```php
+class Person {
+  private string $name;
+}
+```
+
 Explore the [type system](https://github.com/xp-framework/compiler/wiki/Type-system).
 
 ### Annotations
@@ -63,7 +71,7 @@ Because the `==>` operator essentially stands for *omit braces and return*, it w
 
 ```php
 class Person {
-  private $name;
+  private string $name;
   public function name(): string ==> $this->name;
 }
 ```
