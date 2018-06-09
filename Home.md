@@ -29,6 +29,25 @@ $mul= function($a, $b) { return $a * $b; }
 $mul= ($a, $b) ==> $a * $b;
 ```
 
+All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions) can be found here.
+
+### Annotations
+
+One of the most requested PHP features are annotations - or attributes. XP Compiler supports them using HHVM's attributes syntax:
+
+```php
+class FixtureTest extends TestCase {
+
+  <<test>>
+  public function can_create() {
+    new Fixture();
+  }
+}
+```
+
+Continue reading the [overview of supported annotation features](https://github.com/xp-framework/compiler/wiki/Annotations)
+### Compact functions
+
 Because the `==>` operator essentially stands for *omit braces and return*, it will also work in function and method declarations:
 
 ```php
@@ -38,4 +57,6 @@ class Person {
 }
 ```
 
-All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions) can be found here.
+This feature is unique to the XP Compiler and is described in the [XP Compact functions RFC](https://github.com/xp-framework/rfc/issues/241)  
+
+
