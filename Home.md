@@ -18,7 +18,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 
 ### Types
 
-We allow you to express types more concisely. On top of primitives, void, arrays, callables, iterables and value types supported in today's PHP it allows function types as well as array and map types:
+We allow you to express types more concisely. On top of primitives, void, arrays, callables, iterables and value types supported in today's PHP it allows function and union types, mixed, as well as array and map types:
 
 ```php
 function cookies(string $header): array<Cookie> {
