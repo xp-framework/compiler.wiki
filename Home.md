@@ -8,6 +8,8 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 
 ## Features
 
+Some features from newer PHP versions as well as Hack language are still missing. The goal, however, is to have all features implemented - with the exception of where Hack's direction conflicts with PHP! An overview can be seen [on this Wiki page](https://github.com/xp-framework/compiler/wiki/Implementation-status).
+
 | Table of contents | |
 |-|-|
 | [Types](https://github.com/xp-framework/compiler/wiki#types) | [Operators](https://github.com/xp-framework/compiler/wiki#operators) |
@@ -17,6 +19,8 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | [Multiple catches](https://github.com/xp-framework/compiler/wiki#multiple-catches) |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | [Short list syntax](https://github.com/xp-framework/compiler/wiki#short-list-syntax) |
+
+* * * 
 
 ### Types
 
