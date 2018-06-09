@@ -1,5 +1,7 @@
 XP Compiler supports annotations with [HHVM's attributes syntax](https://docs.hhvm.com/hack/attributes/introduction). Annotations can be placed on types, methods, fields as well as method parameters. 
 
+## Basic syntax
+
 The most simple form of an annotation is simply its name as a literal, e.g. `test`. Annotations may have a value, which is enclosed in braces, e.g. `author('Timm Friebe')`. Annotations are surrounded by `<<` and `>>`, and separated by commas.
 
 ```php
@@ -22,6 +24,8 @@ class URLTest extends TestCase {
 }
 ```
 
+## Annotation values
+
 The value inside an annotation can be any of the following:
 
 * A primitive value
@@ -31,6 +35,8 @@ The value inside an annotation can be any of the following:
 * A static member variable
 * An instance creation expression, as seen above
 * A function
+
+## Parameter annotations
 
 Parameter annotations are written inside the parameter list, and before the parameter they belong to:
 
