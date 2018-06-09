@@ -4,7 +4,8 @@ The most simple form of an annotation is simply its name as a literal, e.g. `tes
 
 ```php
 use unittest\actions\RuntimeVersion;
-use Unittest\TestCase;
+use unittest\TestCase;
+use lang\IllegalArgumentException;
 
 <<action(new RuntimeVersion('>=7.0'))>>
 class FixtureTest extends TestCase {
@@ -30,3 +31,11 @@ The value inside an annotation can be any of the following:
 * A static member variable
 * An instance creation expression, as seen above
 * A function
+
+## Further reading
+
+https://github.com/xp-framework/rfc/issues/16
+https://github.com/xp-framework/rfc/issues/218
+https://docs.hhvm.com/hack/attributes/introduction
+https://wiki.php.net/rfc/simple-annotations (Draft)
+https://wiki.php.net/rfc/attributes (Declined)
