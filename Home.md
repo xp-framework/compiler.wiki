@@ -14,6 +14,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) |
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) |
+| [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) |
 
 ### Types
 
@@ -67,4 +68,15 @@ class Person {
 
 This feature is unique to the XP Compiler and is described in the [XP Compact functions RFC](https://github.com/xp-framework/rfc/issues/241)  
 
+### Constructor argument promotion
 
+Another way to shorten your code is to use constructor argument promotion. It replaces the declaration of a member and its initialization via the constructor with a single keyword:
+
+```php
+class Connection {
+  public function __construct(private URL $url) { }
+  public function url() ==> $this->url;
+}
+```
+
+This feature comes from [Hack language](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion)
