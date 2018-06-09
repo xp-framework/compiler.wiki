@@ -8,6 +8,13 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 
 ## Features
 
+| Table of contents |
+|-|
+| [Types](https://github.com/xp-framework/compiler/wiki#types) |
+| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) |
+| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) |
+| [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) |
+
 ### Types
 
 We allow you to express types more concisely. On top of primitives, void, arrays, callables, iterables and value types supported in today's PHP it allows function types as well as array and map types:
@@ -19,17 +26,6 @@ function cookies(string $header): array<Cookie> {
 ```
 
 Explore the [type system](https://github.com/xp-framework/compiler/wiki/Type-system).
-
-### Arrow functions
-
-Using arrow notation, you can shorten closures:
-
-```php
-$mul= function($a, $b) { return $a * $b; }
-$mul= ($a, $b) ==> $a * $b;
-```
-
-All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions) can be found here.
 
 ### Annotations
 
@@ -46,6 +42,18 @@ class FixtureTest extends TestCase {
 ```
 
 Continue reading the [overview of supported annotation features](https://github.com/xp-framework/compiler/wiki/Annotations)
+
+### Arrow functions
+
+Using arrow notation, you can shorten closures:
+
+```php
+$mul= function($a, $b) { return $a * $b; }
+$mul= ($a, $b) ==> $a * $b;
+```
+
+All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions) can be found here.
+
 ### Compact functions
 
 Because the `==>` operator essentially stands for *omit braces and return*, it will also work in function and method declarations:
