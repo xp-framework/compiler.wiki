@@ -8,16 +8,16 @@ use unittest\TestCase;
 use lang\IllegalArgumentException;
 
 <<action(new RuntimeVersion('>=7.0'))>>
-class FixtureTest extends TestCase {
+class URLTest extends TestCase {
 
   <<test>>
   public function can_create() {
-    new Fixture('http://url');
+    new URL('http://url');
   }
 
   <<test, expect(IllegalArgumentException::class>>
-  public function cannot_create_with_malformed_host() {
-    new Fixture('http:--');
+  public function cannot_create_with_malformed_scheme() {
+    new URL('http:--');
   }
 }
 ```
@@ -31,6 +31,17 @@ The value inside an annotation can be any of the following:
 * A static member variable
 * An instance creation expression, as seen above
 * A function
+
+Parameter annotations are written inside the parameter list, and before the parameter they belong to:
+
+```php
+class Synchronize extends Command {
+
+  public function __construct(<<inject(['name' => 'api.url'])>> string $url) {
+     // …
+  }
+}
+```
 
 ## Further reading
 
