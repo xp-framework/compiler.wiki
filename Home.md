@@ -38,6 +38,8 @@ class Person {
 
 Explore the [type system](https://github.com/xp-framework/compiler/wiki/Type-system).
 
+* * * 
+
 ### Annotations
 
 One of the most requested PHP features are annotations - or attributes. XP Compiler supports them using HHVM's attributes syntax:
@@ -54,6 +56,8 @@ class FixtureTest extends TestCase {
 
 Continue reading the [overview of supported annotation features](https://github.com/xp-framework/compiler/wiki/Annotations)
 
+* * * 
+
 ### Arrow functions
 
 Using arrow notation, you can shorten closures:
@@ -64,6 +68,8 @@ $mul= ($a, $b) ==> $a * $b;
 ```
 
 All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions) can be found here.
+
+* * * 
 
 ### Compact functions
 
@@ -78,6 +84,8 @@ class Person {
 
 This feature is unique to the XP Compiler and is described in the [XP Compact functions RFC](https://github.com/xp-framework/rfc/issues/241)  
 
+* * * 
+
 ### Constructor argument promotion
 
 Another way to shorten your code is to use constructor argument promotion. It replaces the declaration of a member and its initialization via the constructor with a single keyword:
@@ -91,6 +99,8 @@ class Connection {
 
 This feature comes from [Hack language](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion)
 
+* * * 
+
 ### Using statement
 
 Another HHVM / Hack feature supported by XP Compiler is the `using` statement. You might know this from C#, or as "try with resources" from Java. It integrates with both the `Disposabe` interface as well as XP's `lang.Closeable`.
@@ -103,6 +113,8 @@ using ($c= new Connection($url)) {
 
 See [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction) for details.
 
+* * * 
+
 ### Null-safe instance operator
 
 Null handling can be tedious. XP Compiler supports the `?->` operator, which accesses instance members like `->`, but only if the expression on the left-hand side is not null.
@@ -113,6 +125,8 @@ $name= $list->first()?->name() ?? '(no name)';
 
 See also the [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe) documentation.
 
+* * * 
+
 ### Operators
 
 Besides the null-safe operator, XP Compiler also supports:
@@ -122,6 +136,8 @@ Besides the null-safe operator, XP Compiler also supports:
 
 These work natively in PHP 7 and above, while being simulated in PHP 5.6
 
+* * * 
+
 ### Trailing commas
 
 Trailing commas are allowed in all places PHP 7.3 supports them:
@@ -130,6 +146,7 @@ Trailing commas are allowed in all places PHP 7.3 supports them:
 * Function calls - `$f(1, 2, )`, see [this RFC](https://wiki.php.net/rfc/trailing-comma-function-calls)
 * Grouped use statements - `use lang\{Value, CommandLine, }`, see [here](https://wiki.php.net/rfc/list-syntax-trailing-commas)
 
+* * * 
 
 ### Anonymous classes
 
@@ -143,6 +160,8 @@ $instance= new class() implements Runnable {
 
 See https://wiki.php.net/rfc/anonymous_classes
 
+* * * 
+
 ### New dereferencing without braces
 
 Because of the way the XP Compiler is implemented, dereferencing from an instance creation expression can be done without the need to put it inside braces:
@@ -152,6 +171,8 @@ $string= new Date()->toString();
 ```
 
 Of course, surrounding it with braces also works!
+
+* * * 
 
 ### Multiple catches
 
@@ -168,6 +189,8 @@ try {
 
 This [PHP 7.1 feature](https://wiki.php.net/rfc/multiple-catch) is simulated on PHP 7.0 and PHP 5.6
 
+* * * 
+
 ### Constant modifiers
 
 Class constants can have a public, private or protected modifier since PHP 7.1:
@@ -182,6 +205,8 @@ class FixtureTest extends TestCase {
 
 See https://wiki.php.net/rfc/class_const_visibility
 
+* * * 
+
 ### Short list syntax
 
 Consistent with short array syntax, you can now also use a shorter form of `list()`:
@@ -192,11 +217,3 @@ Consistent with short array syntax, you can now also use a shorter form of `list
 
 This was [introduced in PHP 7.1](https://wiki.php.net/rfc/short_list_syntax) and will be rewritten in older PHP versions.
 
-
-* * * 
-
-## Implementation status
-
-Some features from newer PHP versions as well as Hack language are still missing. The goal, however, is to have all features implemented - with the exception of where Hack's direction conflicts with PHP!
-
-An overview can be seen [on this Wiki page](https://github.com/xp-framework/compiler/wiki/Implementation-status)
