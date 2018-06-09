@@ -84,11 +84,11 @@ This feature comes from [Hack language](https://docs.hhvm.com/hack/other-feature
 
 ### Using statement
 
-Another HHVM / Hack feature supported by XP Compiler is the `using` statement. You might know this from C#, or as "try with resources" from Java:
+Another HHVM / Hack feature supported by XP Compiler is the `using` statement. You might know this from C#, or as "try with resources" from Java. It integrates with both the `Disposabe` interface as well as XP's `lang.Closeable`.
 
 ```php
 using ($c= new Connection($url)) {
-  // Do things with connection
+  …
 } // $c->close() called automatically
 ```
 
