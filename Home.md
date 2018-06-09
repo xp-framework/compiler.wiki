@@ -10,10 +10,10 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 
 | Table of contents | |
 |-|-|
-| [Types](https://github.com/xp-framework/compiler/wiki#types) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
-| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | [Anonymous classes](https://github.com/xp-framework/compiler/wiki#anonymous-classes) |
-| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | [New dereferencing without braces](https://github.com/xp-framework/compiler/wiki#new-dereferencing-without-braces) |
-| [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | |
+| [Types](https://github.com/xp-framework/compiler/wiki#types) | [Operators](https://github.com/xp-framework/compiler/wiki#operators) |
+| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
+| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | [Anonymous classes](https://github.com/xp-framework/compiler/wiki#anonymous-classes) |
+| [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | [New dereferencing without braces](https://github.com/xp-framework/compiler/wiki#new-dereferencing-without-braces) |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | |
@@ -113,6 +113,15 @@ $name= $list->first()?->name() ?? '(no name)';
 
 See also the [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe) documentation.
 
+### Operators
+
+Besides the null-safe operator, XP Compiler also supports:
+
+* [Null coalesce](https://wiki.php.net/rfc/isset_ternary) - `??`
+* [Comparison](https://wiki.php.net/rfc/combined-comparison-operator) - `<=>`
+
+These work natively in PHP 7 and above, while being simulated in PHP 5.6
+
 ### Trailing commas
 
 Trailing commas are allowed in all places PHP 7.3 supports them:
@@ -143,3 +152,4 @@ $string= new Date()->toString();
 ```
 
 Of course, surrounding it with braces also works!
+
