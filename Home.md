@@ -8,15 +8,15 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 
 ## Features
 
-| Table of contents |
-|-|
-| [Types](https://github.com/xp-framework/compiler/wiki#types) |
-| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) |
-| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) |
-| [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) |
-| [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) |
-| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) |
-| [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) |
+| Table of contents | |
+|-| |
+| [Types](https://github.com/xp-framework/compiler/wiki#types) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
+| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | |
+| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | |
+| [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | |
+| [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | |
+| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | |
+| [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | |
 
 ### Types
 
@@ -112,3 +112,11 @@ $name= $list->first()?->name() ?? '(no name)';
 ```
 
 See also the [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe) documentation.
+
+### Trailing commas
+
+Trailing commas are allowed in all places PHP 7.3 supports them:
+
+* Arrays and maps - this has worked in PHP for a long time
+* Function calls - `$f(1, 2, )`, see [this RFC](https://wiki.php.net/rfc/trailing-comma-function-calls)
+* Grouped use statements - `use lang\{Value, CommandLine, }`, see [here](https://wiki.php.net/rfc/list-syntax-trailing-commas)
