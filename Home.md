@@ -9,7 +9,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 ## Features
 
 | Table of contents | |
-|-| |
+|-|-|
 | [Types](https://github.com/xp-framework/compiler/wiki#types) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
 | [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | |
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | |
