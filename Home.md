@@ -11,7 +11,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | Table of contents | |
 |-|-|
 | [Types](https://github.com/xp-framework/compiler/wiki#types) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
-| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | |
+| [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | [Anonymous classes](https://github.com/xp-framework/compiler/wiki#anonymous-classes) |
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | |
@@ -120,3 +120,16 @@ Trailing commas are allowed in all places PHP 7.3 supports them:
 * Arrays and maps - this has worked in PHP for a long time
 * Function calls - `$f(1, 2, )`, see [this RFC](https://wiki.php.net/rfc/trailing-comma-function-calls)
 * Grouped use statements - `use lang\{Value, CommandLine, }`, see [here](https://wiki.php.net/rfc/list-syntax-trailing-commas)
+
+
+### Anonymous classes
+
+This PHP feature is supported natively in all PHP 7 versions including HHVM, and simulated with the XP class loader in PHP 5.6:
+
+```php
+$instance= new class() implements Runnable {
+  public function run() { … }
+};
+```
+
+See https://wiki.php.net/rfc/anonymous_classes
