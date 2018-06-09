@@ -1,3 +1,5 @@
+The following table gives an overview of the current implementation status. The goal is to have check marks everywhere!
+
 | Feature                                                                                     | PHP 5.6  | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  |
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- |
 | **Future** - these might or might not be part of PHP next                                   |          |          |          |          |          |
