@@ -12,7 +12,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 |-|-|
 | [Types](https://github.com/xp-framework/compiler/wiki#types) | [Trailing commas](https://github.com/xp-framework/compiler/wiki#trailing-commas) |
 | [Annotations](https://github.com/xp-framework/compiler/wiki#annotations) | [Anonymous classes](https://github.com/xp-framework/compiler/wiki#anonymous-classes) |
-| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | |
+| [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | [New dereferencing without braces](https://github.com/xp-framework/compiler/wiki#new-dereferencing-without-braces) |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | |
@@ -133,3 +133,13 @@ $instance= new class() implements Runnable {
 ```
 
 See https://wiki.php.net/rfc/anonymous_classes
+
+### New dereferencing without braces
+
+Because of the way the XP Compiler is implemented, dereferencing from an instance creation expression can be done without the need to put it inside braces:
+
+```php
+$string= new Date()->toString();
+```
+
+Of course, surrounding it with braces also works!
