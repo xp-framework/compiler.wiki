@@ -15,8 +15,7 @@ XP Compiler can be used in two ways: First of all, there is a command line tool,
 | [Arrow functions](https://github.com/xp-framework/compiler/wiki#arrow-functions) | [Anonymous classes](https://github.com/xp-framework/compiler/wiki#anonymous-classes) |
 | [Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions) | [New dereferencing without braces](https://github.com/xp-framework/compiler/wiki#new-dereferencing-without-braces) |
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | [Multiple catches](https://github.com/xp-framework/compiler/wiki#multiple-catches) |
-| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers
-](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
+| [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | |
 
 ### Types
