@@ -34,7 +34,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Nullabe types](https://wiki.php.net/rfc/nullable_types)                                  | ✔(1)   | ✔(1)   | *native* | *native*  | *native* |
 |                                                                                             |          |          |          |          |          |
 | **[PHP 7.0](https://wiki.php.net/rfc#php_70)**                                              |          |          |          |          |          |
-| • [Unicode escape sequences](https://github.com/xp-framework/compiler/issues/38)            | ✖      | *native* | *native* | *native*  | *native* |
+| • [Unicode escape sequences](https://github.com/xp-framework/compiler/issues/38)            | ✔      | *native* | *native* | *native*  | *native* |
 | • [Grouped use](https://wiki.php.net/rfc/group_use_declarations)                            | ✔(2)   | ✔(2)    | ✔(2)   | ✔(2)    | ✔(2)    |
 | • [Null coalesce (??)](https://wiki.php.net/rfc/isset_ternary)                              | ✔      | *native* | *native* | *native*  | *native* |
 | • [Comparison (<=>)](https://wiki.php.net/rfc/combined-comparison-operator)                 | ✔      | *native* | *native* | *native*  | *native* |
