@@ -19,7 +19,7 @@ Some features from newer PHP versions as well as Hack language are still missing
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | [Multiple catches](https://github.com/xp-framework/compiler/wiki#multiple-catches) |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | [Short list syntax](https://github.com/xp-framework/compiler/wiki#short-list-syntax) |
-| [Unicode escapes](https://github.com/xp-framework/compiler/wiki#unicode-escapes) |  |
+| [Unicode escapes](https://github.com/xp-framework/compiler/wiki#unicode-escapes) | [Splat operator in arrays](https://github.com/xp-framework/compiler/wiki#splat-operator-in-arrays) |
 
 * * * 
 
@@ -233,3 +233,19 @@ $str= "\u{1F602}"; // 😂
 ```
 
 See https://wiki.php.net/rfc/unicode_escape
+
+* * * 
+
+### Splat operator in arrays
+
+Instead of having to write `array_merge()`, the XP Compiler will allow using the `...` operator inside arrays:
+
+```php
+$commandLine= ['xp', Splat::class, ...$args];
+
+// same as:
+$commandLine= array_merge(['xp', Splat::class], $args);
+```
+
+This feature was drafted as a PHP RFC at https://wiki.php.net/rfc/additional-splat-usage
+```
