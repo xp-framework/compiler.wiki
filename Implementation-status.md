@@ -8,7 +8,6 @@ The following table gives an overview of the current implementation status. The 
 | • [XP Compact functions](https://github.com/xp-framework/rfc/issues/241)                    | ✔      | ✔       | ✔      | ✔       | ✔       |
 | • [Property types](https://wiki.php.net/rfc/property_type_hints)                            | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    |
 | • [Splat operator in arrays](https://wiki.php.net/rfc/additional-splat-usage)               | ✔      | ✔       | ✔      | ✔       | ✔       |
-
 |                                                                                             |          |          |          |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |
 | • [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe)             | ✔      | ✔       | ✔      | ✔       | ✔       |
