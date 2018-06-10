@@ -50,5 +50,5 @@ The following table gives an overview of the current implementation status. The 
 Notes:
 
 1. *Currently unchecked.*
-2. *Namespaces and imports are resolved by the compiler and not emitted.*
+2. *Namespaces are resolved by the compiler and emitted fully qualified.*
 3. *Limited to receiving values currently, sending / throwing not yet implemented*
