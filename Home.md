@@ -19,6 +19,7 @@ Some features from newer PHP versions as well as Hack language are still missing
 | [Constructor argument promotion](https://github.com/xp-framework/compiler/wiki#constructor-argument-promotion) | [Multiple catches](https://github.com/xp-framework/compiler/wiki#multiple-catches) |
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | [Short list syntax](https://github.com/xp-framework/compiler/wiki#short-list-syntax) |
+| [Unicode escapes](https://github.com/xp-framework/compiler/wiki#unicode-escapes) |  |
 
 * * * 
 
@@ -221,3 +222,14 @@ Consistent with short array syntax, you can now also use a shorter form of `list
 
 This was [introduced in PHP 7.1](https://wiki.php.net/rfc/short_list_syntax) and will be rewritten in older PHP versions.
 
+* * * 
+
+### Unicode escapes
+
+This PHP 7.0 feature now also works in PHP 5.6
+
+```php
+$str= "\u{1F602}"; // 😂
+```
+
+See https://wiki.php.net/rfc/unicode_escape
