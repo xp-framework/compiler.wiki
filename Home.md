@@ -192,7 +192,7 @@ try {
 }
 ```
 
-This [PHP 7.1 feature](https://wiki.php.net/rfc/multiple-catch) is simulated on PHP 7.0 and PHP 5.6
+This [PHP 7.1 feature](https://wiki.php.net/rfc/multiple-catch) is simulated on PHP 7.0 and PHP 5.6. In addition, XP compiler also supports omitting the types in order to catch all exceptions (`try { … } catch ($e) { … }`).
 
 * * * 
 
