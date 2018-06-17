@@ -87,7 +87,7 @@ class Person {
 }
 ```
 
-This feature is unique to the XP Compiler and is described in the [XP Compact functions RFC](https://github.com/xp-framework/rfc/issues/241)  
+This feature is unique to the XP Compiler (not found in PHP or Hack Language) and is described in the [XP Compact functions RFC](https://github.com/xp-framework/rfc/issues/241). See also C#'s [Expression-bodied members](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/statements-expressions-operators/expression-bodied-members).
 
 * * * 
 
