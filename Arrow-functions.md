@@ -3,15 +3,20 @@ Arrow functions are shorter than function expressions and automatically capture 
 ## Basic syntax
 
 ```php
-(param1, param2, ... paramN) ==> expression
-(param1, param2, ... paramN): returnType ==> expression
+(param1, param2, …, paramN) ==> expression
+(param1, param2, …, paramN) ==> { statements }
 
 // Empty parameter lists are expressed by a pair of parentheses
 () ==> expression
-(): returnType ==> expression
+() ==> { statements }
 
 // Parentheses are optional if there is only one parameter and no return type
 param ==> expression
+param ==> { statements }
+
+// Return types can be added
+(param1, param2, …, paramN): returnType ==> expression
+(param1, param2, …, paramN): returnType ==> { statements }
 ```
 
 ## Motivation
