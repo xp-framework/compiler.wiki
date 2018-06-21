@@ -242,7 +242,7 @@ See https://wiki.php.net/rfc/unicode_escape
 With XP Compiler, `throw` can be used inside ternary (?:) and null-coalesce (??) operators as well as inside lambda expressions and compact function syntax.
 
 ```php
-$command= $args ? $args[0] : throw new IllegalArgumentException('At least one argument expected');
+$command= $args ? $args[0] : throw new IllegalArgumentException('Argument expected');
 
 class Test {
   public function invoke() ==> throw new MethodNotImplementedException(__METHOD__);
