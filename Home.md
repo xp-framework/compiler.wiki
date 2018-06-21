@@ -1,6 +1,7 @@
 # What is XP Compiler?
 
-XP Compiler compiles future PHP to today's PHP. Kind of like the TypeScript of the PHP world.
+XP Compiler compiles future PHP to today's PHP. Kind of like the [Babel](https://babeljs.io/
+) of the PHP world.
 
 It supports a large set of Hack, PHP 7.3, PHP 7.2, PHP 7.1 and PHP 7.0 but runs on anything >= PHP 5.6. Builtin features from newer PHP versions are translated to work with the currently executing runtime if necessary.
 
