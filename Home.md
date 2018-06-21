@@ -20,6 +20,7 @@ Some features from newer PHP versions as well as Hack language are still missing
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | [Short list syntax](https://github.com/xp-framework/compiler/wiki#short-list-syntax) |
 | [Unicode escapes](https://github.com/xp-framework/compiler/wiki#unicode-escapes) | [Splat operator in arrays](https://github.com/xp-framework/compiler/wiki#splat-operator-in-arrays) |
+| [Throw expressions](https://github.com/xp-framework/compiler/wiki#throw-expressions) | |
 
 * * * 
 
@@ -233,6 +234,22 @@ $str= "\u{1F602}"; // 😂
 ```
 
 See https://wiki.php.net/rfc/unicode_escape
+
+* * * 
+
+### Throw expressions
+
+With XP Compiler, `throw` can be used inside ternary (?:) and null-coalesce (??) operators as well as inside lambda expressions and compact function syntax.
+
+```php
+$command= $args ? $args[0] : throw new IllegalArgumentException('At least one argument expected');
+
+class Test {
+  public function invoke() ==> throw new MethodNotImplementedException(__METHOD__);
+}
+```
+
+This feature is unique to XP Compiler and neither present in PHP nor HHVM. It is inspired by C# 7.0 and an open JavaScript proposal, as well as Kotlin.
 
 * * * 
 
