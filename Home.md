@@ -271,12 +271,12 @@ This feature was drafted as a PHP RFC at https://wiki.php.net/rfc/additional-spl
 
 ### Casting
 
-All types in the type system can also be cast to. The following all also work in PHP:
+All types in the [type system](https://github.com/xp-framework/compiler/wiki/Type-system) can also be cast to. The following all also work in PHP:
 
 ```php
 $i= (int)"123";     // 123
 $s= (string)$name;  // string, invokes __toString() if object, coerces otherwise
-$a= (array)$value;  // array, objects' properties, an empty array for NULL, array w/ value otherwise
+$a= (array)$value;  // array, objects' properties, an empty array for NULL, [$value]
 ```
 
 On top of this, XP Compiler supports value type casts:
@@ -285,7 +285,7 @@ On top of this, XP Compiler supports value type casts:
 $h= (Handle)$h;     // invokes cast($h, Handle::class)
 ```
 
-Also, nullable types work out of the box:
+Also, [casting to nullable types](https://github.com/xp-framework/compiler/issues/55) work out of the box:
 
 ```php
 $i= (?int)null;     // null
