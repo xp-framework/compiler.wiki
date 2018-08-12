@@ -266,7 +266,6 @@ $commandLine= array_merge(['xp', Splat::class], $args);
 ```
 
 This feature was drafted as a PHP RFC at https://wiki.php.net/rfc/additional-splat-usage
-```
 
 * * * 
 
@@ -277,7 +276,7 @@ All types in the type system can also be cast to. The following all also work in
 ```php
 $i= (int)"123";     // 123
 $s= (string)$name;  // string, invokes __toString() if object, coerces otherwise
-$a= (array)$value;  // array, object properties for object, an empty array for NULL, array w/ value otherwise
+$a= (array)$value;  // array, objects' properties, an empty array for NULL, array w/ value otherwise
 ```
 
 On top of this, XP Compiler supports value type casts:
