@@ -21,7 +21,7 @@ Some features from newer PHP versions as well as Hack language are still missing
 | [Using statement](https://github.com/xp-framework/compiler/wiki#using-statement) | [Constant modifiers](https://github.com/xp-framework/compiler/wiki#constant-modifiers) |
 | [Null-safe instance operator](https://github.com/xp-framework/compiler/wiki#null-safe-instance-operator) | [Short list syntax](https://github.com/xp-framework/compiler/wiki#short-list-syntax) |
 | [Unicode escapes](https://github.com/xp-framework/compiler/wiki#unicode-escapes) | [Splat operator in arrays](https://github.com/xp-framework/compiler/wiki#splat-operator-in-arrays) |
-| [Throw expressions](https://github.com/xp-framework/compiler/wiki#throw-expressions) | |
+| [Throw expressions](https://github.com/xp-framework/compiler/wiki#throw-expressions) | [Casting](https://github.com/xp-framework/compiler/wiki#casting) |
 
 * * * 
 
@@ -266,4 +266,29 @@ $commandLine= array_merge(['xp', Splat::class], $args);
 ```
 
 This feature was drafted as a PHP RFC at https://wiki.php.net/rfc/additional-splat-usage
+```
+
+* * * 
+
+### Casting
+
+All types in the type system can also be cast to. The following all also work in PHP:
+
+```php
+$i= (int)"123";     // 123
+$s= (string)$name;  // string, invokes __toString() if object, coerces otherwise
+$a= (array)$value;  // array, object properties for object, an empty array for NULL, array w/ value otherwise
+```
+
+On top of this, XP Compiler supports value type casts:
+
+```php
+$h= (Handle)$h;     // invokes cast($h, Handle::class)
+```
+
+Also, nullable types work out of the box:
+
+```php
+$i= (?int)null;     // null
+$h= (?Handle)$h;    // null or an instance of Handle
 ```
