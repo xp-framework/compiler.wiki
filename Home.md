@@ -285,7 +285,7 @@ On top of this, XP Compiler supports value type casts:
 $h= (Handle)$h;     // invokes cast($h, Handle::class)
 ```
 
-Also, [casting to nullable types](https://github.com/xp-framework/compiler/issues/55) work out of the box:
+Also, [casting to nullable types](https://wiki.php.net/rfc/nullable-casting) work out of the box:
 
 ```php
 $i= (?int)null;     // null
