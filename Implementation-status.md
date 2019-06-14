@@ -8,7 +8,6 @@ The following table gives an overview of the current implementation status. The 
 | • [Mixed type](https://wiki.php.net/rfc/reserve_even_more_types_in_php_7)                   | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 | • [Union types](https://github.com/xp-framework/compiler/wiki/Type-system#type-unions)      | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 | • [XP Compact functions](https://github.com/xp-framework/rfc/issues/241)                    | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
-| • [Splat operator in arrays](https://wiki.php.net/rfc/additional-splat-usage)               | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |
 | • [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe)             | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
