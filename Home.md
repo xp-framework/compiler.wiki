@@ -71,7 +71,7 @@ Using arrow notation, you can shorten closures:
 
 ```php
 $mul= function($a, $b) { return $a * $b; }
-$mul= ($a, $b) ==> $a * $b;
+$mul= fn($a, $b) => $a * $b;
 ```
 
 All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions) can be found here.
@@ -80,12 +80,12 @@ All details on [arrow functions](https://github.com/xp-framework/compiler/wiki/A
 
 ### Compact functions
 
-Because the `==>` operator essentially stands for *omit braces and return*, it will also work in function and method declarations:
+Because the `=>` operator essentially stands for *omit braces and return*, it will also work in function and method declarations:
 
 ```php
 class Person {
   private string $name;
-  public function name(): string ==> $this->name;
+  public fn name(): string => $this->name;
 }
 ```
 
@@ -100,7 +100,7 @@ Another way to shorten your code is to use constructor argument promotion. It re
 ```php
 class Connection {
   public function __construct(private URL $url) { }
-  public function url() ==> $this->url;
+  public fn url() => $this->url;
 }
 ```
 
@@ -246,7 +246,7 @@ With XP Compiler, `throw` can be used inside ternary (?:) and null-coalesce (??)
 $command= $args ? $args[0] : throw new IllegalArgumentException('Argument expected');
 
 class Test {
-  public function invoke() ==> throw new MethodNotImplementedException(__METHOD__);
+  public fn invoke() => throw new MethodNotImplementedException(__METHOD__);
 }
 ```
 
