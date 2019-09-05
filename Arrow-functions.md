@@ -3,20 +3,16 @@ Arrow functions are shorter than function expressions and automatically capture 
 ## Basic syntax
 
 ```php
-(param1, param2, …, paramN) ==> expression
-(param1, param2, …, paramN) ==> { statements }
+fn(param1, param2, …, paramN) => expression
+fn(param1, param2, …, paramN) => { statements }
 
 // Empty parameter lists are expressed by a pair of parentheses
-() ==> expression
-() ==> { statements }
-
-// Parentheses are optional if there is only one parameter and no return type
-param ==> expression
-param ==> { statements }
+fn() => expression
+fn() => { statements }
 
 // Return types can be added
-(param1, param2, …, paramN): returnType ==> expression
-(param1, param2, …, paramN): returnType ==> { statements }
+fn(param1, param2, …, paramN): returnType ==> expression
+fn(param1, param2, …, paramN): returnType ==> { statements }
 ```
 
 ## Motivation
@@ -26,7 +22,7 @@ Arrow functions allow for shorter and more concise syntax.
 ```php
 $materials->map(function($m) { return $m->length(); });
 
-$materials->map($m ==> $m->length());
+$materials->map(fn($m) => $m->length());
 ```
 
 ## Typing
@@ -34,7 +30,7 @@ $materials->map($m ==> $m->length());
 As in function expressions, parameters can be typed:
 
 ```php
-$connect= (Uri $uri) ==> new HttpConnection($uri);
+$connect= fn(Uri $uri) => new HttpConnection($uri);
 ```
 
 ## Capturing
