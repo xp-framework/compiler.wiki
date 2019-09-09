@@ -65,7 +65,7 @@ class Users {
 }
 ```
 
-See also https://wiki.php.net/rfc/union_types
+See also https://wiki.php.net/rfc/union_types and https://github.com/php/php-rfcs/pull/1
 
 ## Iteration
 
