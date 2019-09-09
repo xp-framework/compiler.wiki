@@ -14,7 +14,6 @@ The following table gives an overview of the current implementation status. The 
 | • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 | • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
-| • [Lambdas / arrow functions](https://github.com/xp-framework/compiler/wiki/Arrow-functions)| ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 | • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 | • [Constructor argument promotion](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion) | ✔ | ✔ | ✔ | ✔     | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |
