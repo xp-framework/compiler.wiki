@@ -6,7 +6,6 @@ The following table gives an overview of the current implementation status. The 
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [Throw expressions](https://github.com/xp-framework/compiler/wiki#throw-expressions)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [Mixed type](https://wiki.php.net/rfc/reserve_even_more_types_in_php_7)                   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
-| • [XP Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions)   | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 |                                                                                             |          |          |          |          |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |
 | • [Null-safe instance operator](https://docs.hhvm.com/hack/operators/null-safe)             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
