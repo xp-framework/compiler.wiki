@@ -6,7 +6,6 @@ The following table gives an overview of the current implementation status. The 
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 | • [Throw expressions](https://github.com/xp-framework/compiler/wiki#throw-expressions)      | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 | • [Mixed type](https://wiki.php.net/rfc/reserve_even_more_types_in_php_7)                   | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
-| • [Union types](https://github.com/xp-framework/compiler/wiki/Type-system#type-unions)      | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 | • [XP Compact functions](https://github.com/xp-framework/compiler/wiki#compact-functions)   | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |
@@ -16,6 +15,10 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 | • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 | • [Constructor argument promotion](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion) | ✔ | ✔ | ✔ | ✔     | ✔       | ✔      |
+|                                                                                             |          |          |          |          |          |          |
+| **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |
+| • [Union types](https://wiki.php.net/rfc/union_types_v2)                                    | ✔(1)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
+| • [Arbitrary expression support for new](https://wiki.php.net/rfc/variable_syntax_tweaks)   | ✔      | ✔       | ✔      | ✔       | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |
 | **[PHP 7.4](https://wiki.php.net/rfc#php_74)**                                              |          |          |          |          |          |          |
 | • [Spread Operator in Array Expression](https://wiki.php.net/rfc/spread_operator_for_array) | ✔      | ✔       | ✔      | ✔       | ✔       | *native* |
