@@ -16,6 +16,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Constructor argument promotion](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion) | ✔ | ✔ | ✔ | ✔     | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |
 | **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |
+| • [::class on objects](https://wiki.php.net/rfc/class_name_literal_on_object)               | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
 | • [Union types](https://wiki.php.net/rfc/union_types_v2)                                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* |
 | • [Arbitrary expression support for new](https://wiki.php.net/rfc/variable_syntax_tweaks)   | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
 |                                                                                             |          |          |          |          |          |          |
@@ -57,4 +58,4 @@ The following table gives an overview of the current implementation status. The 
 Notes:
 
 1. *Currently unchecked.*
-2. *Namespaces are resolved by the compiler and emitted fully qualified.*
+2. *Namespaces are resolved by the compiler and emitted fully qualified.*A
