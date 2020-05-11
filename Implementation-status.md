@@ -58,4 +58,4 @@ The following table gives an overview of the current implementation status. The 
 Notes:
 
 1. *Currently unchecked.*
-2. *Namespaces are resolved by the compiler and emitted fully qualified.*A
+2. *Namespaces are resolved by the compiler and emitted fully qualified.*
