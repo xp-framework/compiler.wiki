@@ -4,7 +4,6 @@ The following table gives an overview of the current implementation status. The 
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | **Future** - these might or might not be part of PHP next                                   |          |          |          |          |          |          |
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
-| • [Throw expressions](https://github.com/xp-framework/compiler/wiki#throw-expressions)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [Mixed type](https://wiki.php.net/rfc/reserve_even_more_types_in_php_7)                   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |          |          |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |
@@ -12,10 +11,11 @@ The following table gives an overview of the current implementation status. The 
 | • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
-| • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [Constructor argument promotion](https://docs.hhvm.com/hack/other-features/constructor-parameter-promotion) | ✔ | ✔ | ✔ | ✔     | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |
 | **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |
+| • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
+| • [Throw expressions](https://wiki.php.net/rfc/throw_expression)                            | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [::class on objects](https://wiki.php.net/rfc/class_name_literal_on_object)               | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
 | • [Union types](https://wiki.php.net/rfc/union_types_v2)                                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* |
 | • [Arbitrary expression support for new](https://wiki.php.net/rfc/variable_syntax_tweaks)   | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
