@@ -52,9 +52,11 @@ Explore the [type system](https://github.com/xp-framework/compiler/wiki/Type-sys
 One of the most requested PHP features are annotations - or attributes. XP Compiler supports them using HHVM's attributes syntax:
 
 ```php
-class FixtureTest extends TestCase {
+use unittest\Test;
 
-  <<test>>
+class FixtureTest {
+
+  #[Test]
   public function can_create() {
     new Fixture();
   }
