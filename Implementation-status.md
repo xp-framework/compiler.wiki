@@ -4,7 +4,6 @@ The following table gives an overview of the current implementation status. The 
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | **Future** - these might or might not be part of PHP next                                   |          |          |          |          |          |          |
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
-| • [Mixed type](https://wiki.php.net/rfc/reserve_even_more_types_in_php_7)                   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |          |          |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |
 | • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
@@ -12,10 +11,14 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |          |          |          |          |
 | **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |
+| • [Static return type](https://wiki.php.net/rfc/static_return_type)                         |          |          |          |          |          | *native* |
+| • [Match expression](https://wiki.php.net/rfc/match_expression_v2)                          | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
+| • [Named Arguments](https://wiki.php.net/rfc/named_params)                                  | ✔(3)    | ✔(3)   | ✔(3)    | ✔(3)    | ✔(3)   | *native* |
+| • [Mixed type](https://wiki.php.net/rfc/mixed_type_v2)                                      | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* |
 | • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
 | • [Null-safe instance operator](https://wiki.php.net/rfc/nullsafe_operator)                 | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | 
-| • [Constructor argument promotion](https://wiki.php.net/rfc/constructor_promotion)          | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
-| • [Throw expressions](https://wiki.php.net/rfc/throw_expression)                            | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
+| • [Constructor argument promotion](https://wiki.php.net/rfc/constructor_promotion)          | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
+| • [Throw expressions](https://wiki.php.net/rfc/throw_expression)                            | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
 | • [::class on objects](https://wiki.php.net/rfc/class_name_literal_on_object)               | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
 | • [Union types](https://wiki.php.net/rfc/union_types_v2)                                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* |
 | • [Arbitrary expression support for new](https://wiki.php.net/rfc/variable_syntax_tweaks)   | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
@@ -59,3 +62,4 @@ Notes:
 
 1. *Currently unchecked.*
 2. *Namespaces are resolved by the compiler and emitted fully qualified.*
+3. *Only in the correct order.*
