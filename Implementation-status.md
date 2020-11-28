@@ -5,6 +5,7 @@ The following table gives an overview of the current implementation status. The 
 | **Future PHP?**                                                                             |          |          |          |          |          |          |          |
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
 | • [Match without expression](https://wiki.php.net/rfc/match_expression_v2#allow_dropping_true) | ✔    | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
+| • [fn with block](https://wiki.php.net/rfc/arrow_functions_v2#multi-statement_bodies)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |         |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |         |
 | • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |  ✔      |
