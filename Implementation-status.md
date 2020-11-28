@@ -1,62 +1,65 @@
 The following table gives an overview of the current implementation status. The goal is to have check marks everywhere!
 
-| Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  |
-| ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| **Future** - these might or might not be part of PHP next                                   |          |          |          |          |          |          |
-| • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
-|                                                                                             |          |          |          |          |          |          |
-| **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |
-| • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
-| • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
-| • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
-|                                                                                             |          |          |          |          |          |          |
-| **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |
-| • [Static return type](https://wiki.php.net/rfc/static_return_type)                         |          |          |          |          |          | *native* |
-| • [Match expression](https://wiki.php.net/rfc/match_expression_v2)                          | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
-| • [Named Arguments](https://wiki.php.net/rfc/named_params)                                  | ✔(3)    | ✔(3)   | ✔(3)    | ✔(3)    | ✔(3)   | *native* |
-| • [Mixed type](https://wiki.php.net/rfc/mixed_type_v2)                                      | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* |
-| • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |
-| • [Null-safe instance operator](https://wiki.php.net/rfc/nullsafe_operator)                 | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | 
-| • [Constructor argument promotion](https://wiki.php.net/rfc/constructor_promotion)          | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
-| • [Throw expressions](https://wiki.php.net/rfc/throw_expression)                            | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
-| • [::class on objects](https://wiki.php.net/rfc/class_name_literal_on_object)               | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
-| • [Union types](https://wiki.php.net/rfc/union_types_v2)                                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* |
-| • [Arbitrary expression support for new](https://wiki.php.net/rfc/variable_syntax_tweaks)   | ✔       | ✔      | ✔       | ✔       | ✔      | *native* |
-|                                                                                             |          |          |          |          |          |          |
-| **[PHP 7.4](https://wiki.php.net/rfc#php_74)**                                              |          |          |          |          |          |          |
-| • [Spread Operator in Array Expression](https://wiki.php.net/rfc/spread_operator_for_array) | ✔       | ✔      | ✔       | ✔       | *native* | *native* |
-| • [Numeric Literal Separator](https://wiki.php.net/rfc/numeric_literal_separator)           | ✔       | ✔      | ✔       | ✔       | *native* | *native* |
-| • [Arrow functions](https://wiki.php.net/rfc/arrow_functions_v2)                            | ✔       | ✔      | ✔       | ✔       | *native* | *native* |
-| • [Property types](https://wiki.php.net/rfc/typed_properties_v2)                            | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | *native* | *native* |
-|                                                                                             |          |          |          |          |          |          |
-| **[PHP 7.3](https://wiki.php.net/rfc#php_73)**                                              |          |          |          |          |          |          |
-| • [list() Reference Assignment](https://github.com/xp-framework/compiler/issues/31)         | ✖        | ✖        | ✖    | *native* | *native* | *native* |
-| • [Trailing commas in function calls](https://wiki.php.net/rfc/trailing-comma-function-calls) | ✔        | ✔        | ✔  | *native* | *native* | *native* |
-|                                                                                             |          |          |          |          |          |          |
-| **[PHP 7.2](https://wiki.php.net/rfc#php_72)**                                              |          |          |          |          |          |          |
-| • [Trailing commas in grouped namepaces](https://wiki.php.net/rfc/list-syntax-trailing-commas) | ✔      | ✔     | *native*  | *native* | *native* | *native* |
-| • [Object type](https://wiki.php.net/rfc/object-typehint)                                   | ✔(1)   | ✔(1)    | *native*  | *native* | *native* | *native* |
-|                                                                                             |          |          |          |          |          |          |
-| **[PHP 7.1](https://wiki.php.net/rfc#php_71)**                                              |          |          |          |          |          |          |
-| • [Multiple catch](https://wiki.php.net/rfc/multiple-catch)                                 | ✔      | *native* | *native*  | *native* | *native* | *native* |
-| • [Void](https://github.com/xp-framework/compiler/wiki/Type-system#void)                    | ✔(1)   | *native* | *native*  | *native* | *native* | *native* |
-| • [Iterable](https://github.com/xp-framework/compiler/wiki/Type-system#iteration)           | ✔(1)   | *native* | *native*  | *native* | *native* | *native* |
-| • [Constant modifiers](https://wiki.php.net/rfc/class_const_visibility)                     | ✔(1)   | *native* | *native*  | *native* | *native* | *native* |
-| • [Short list syntax](https://wiki.php.net/rfc/short_list_syntax)                           | ✔      | *native* | *native*  | *native* | *native* | *native* |
-| • [Nullabe types](https://wiki.php.net/rfc/nullable_types)                                  | ✔(1)   | *native* | *native*  | *native* | *native* | *native* |
-|                                                                                             |          |          |          |          |          |          |
-| **[PHP 7.0](https://wiki.php.net/rfc#php_70)**                                              |          |          |          |          |          |          |
-| • [Unicode escape sequences](https://github.com/xp-framework/compiler/issues/38)            | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Grouped use](https://wiki.php.net/rfc/group_use_declarations)                            | ✔(2)    | ✔(2)   | ✔(2)    | ✔(2)    | ✔(2)    | ✔(2)    |
-| • [Null coalesce (??)](https://wiki.php.net/rfc/isset_ternary)                              | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Comparison (<=>)](https://wiki.php.net/rfc/combined-comparison-operator)                 | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Scalar types](https://wiki.php.net/rfc/scalar_type_hints_v5)                             | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Return types](https://wiki.php.net/rfc/return_types)                                     | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Variable syntax](https://wiki.php.net/rfc/uniform_variable_syntax)                       | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Anonymous classes](https://wiki.php.net/rfc/anonymous_classes)                           | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Keywords as methods](https://wiki.php.net/rfc/context_sensitive_lexer)                   | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Generator "yield from"](https://wiki.php.net/rfc/generator-delegation)                   | *native* | *native* | *native*  | *native* | *native* | *native* |
-| • [Generator return](https://wiki.php.net/rfc/generator-return-expressions)                 | *native* | *native* | *native*  | *native* | *native* | *native* |
+| Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  |
+| ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| **Future PHP?**                                                                             |          |          |          |          |          |          |          |
+| • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
+|                                                                                             |          |          |          |          |          |          |         |
+| **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |         |
+| • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |  ✔      |
+| • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    |
+| • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    |
+|                                                                                             |          |          |          |          |          |          |         |
+| **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |
+| • [Octal integer literal notation](https://wiki.php.net/rfc/explicit_octal_notation)        | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       |
+|                                                                                             |          |          |          |          |          |          |          |
+| **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |          |
+| • [Static return type](https://wiki.php.net/rfc/static_return_type)                         |          |          |          |          |          | *native* | *native* |
+| • [Match expression](https://wiki.php.net/rfc/match_expression_v2)                          | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | *native* |
+| • [Named Arguments](https://wiki.php.net/rfc/named_params)                                  | ✔(3)    | ✔(3)   | ✔(3)    | ✔(3)    | ✔(3)   | *native* | *native* |
+| • [Mixed type](https://wiki.php.net/rfc/mixed_type_v2)                                      | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* | *native* |
+| • [Attributes / Annotations](https://github.com/xp-framework/compiler/wiki/Annotations)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔      |
+| • [Null-safe instance operator](https://wiki.php.net/rfc/nullsafe_operator)                 | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | *native* | 
+| • [Constructor argument promotion](https://wiki.php.net/rfc/constructor_promotion)          | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | *native* |
+| • [Throw expressions](https://wiki.php.net/rfc/throw_expression)                            | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | *native* |
+| • [::class on objects](https://wiki.php.net/rfc/class_name_literal_on_object)               | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | *native* |
+| • [Union types](https://wiki.php.net/rfc/union_types_v2)                                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | *native* | *native* |
+| • [Arbitrary expression support for new](https://wiki.php.net/rfc/variable_syntax_tweaks)   | ✔       | ✔      | ✔       | ✔       | ✔      | *native* | *native* |
+|                                                                                             |          |          |          |          |          |          |          |
+| **[PHP 7.4](https://wiki.php.net/rfc#php_74)**                                              |          |          |          |          |          |          |          |
+| • [Spread Operator in Array Expression](https://wiki.php.net/rfc/spread_operator_for_array) | ✔       | ✔      | ✔       | ✔       | *native* | *native* | *native* |
+| • [Numeric Literal Separator](https://wiki.php.net/rfc/numeric_literal_separator)           | ✔       | ✔      | ✔       | ✔       | *native* | *native* | *native* |
+| • [Arrow functions](https://wiki.php.net/rfc/arrow_functions_v2)                            | ✔       | ✔      | ✔       | ✔       | *native* | *native* | *native* |
+| • [Property types](https://wiki.php.net/rfc/typed_properties_v2)                            | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | *native* | *native* | *native* |
+|                                                                                             |          |          |          |          |          |          |          |
+| **[PHP 7.3](https://wiki.php.net/rfc#php_73)**                                              |          |          |          |          |          |          |          |
+| • [list() Reference Assignment](https://github.com/xp-framework/compiler/issues/31)         | ✖        | ✖        | ✖    | *native* | *native* | *native* | *native* |
+| • [Trailing commas in function calls](https://wiki.php.net/rfc/trailing-comma-function-calls) | ✔        | ✔        | ✔  | *native* | *native* | *native* | *native* |
+|                                                                                             |          |          |          |          |          |          |          |
+| **[PHP 7.2](https://wiki.php.net/rfc#php_72)**                                              |          |          |          |          |          |          |          |
+| • [Trailing commas in grouped namepaces](https://wiki.php.net/rfc/list-syntax-trailing-commas) | ✔      | ✔     | *native*  | *native* | *native* | *native* | *native* |
+| • [Object type](https://wiki.php.net/rfc/object-typehint)                                   | ✔(1)   | ✔(1)    | *native*  | *native* | *native* | *native* | *native* |
+|                                                                                             |          |          |          |          |          |          |          |
+| **[PHP 7.1](https://wiki.php.net/rfc#php_71)**                                              |          |          |          |          |          |          |          |
+| • [Multiple catch](https://wiki.php.net/rfc/multiple-catch)                                 | ✔      | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Void](https://github.com/xp-framework/compiler/wiki/Type-system#void)                    | ✔(1)   | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Iterable](https://github.com/xp-framework/compiler/wiki/Type-system#iteration)           | ✔(1)   | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Constant modifiers](https://wiki.php.net/rfc/class_const_visibility)                     | ✔(1)   | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Short list syntax](https://wiki.php.net/rfc/short_list_syntax)                           | ✔      | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Nullabe types](https://wiki.php.net/rfc/nullable_types)                                  | ✔(1)   | *native* | *native*  | *native* | *native* | *native* | *native* |
+|                                                                                             |          |          |          |          |          |          |          |
+| **[PHP 7.0](https://wiki.php.net/rfc#php_70)**                                              |          |          |          |          |          |          |          |
+| • [Unicode escape sequences](https://github.com/xp-framework/compiler/issues/38)            | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Grouped use](https://wiki.php.net/rfc/group_use_declarations)                            | ✔(2)    | ✔(2)   | ✔(2)    | ✔(2)    | ✔(2)    | ✔(2)    |✔(2)    |
+| • [Null coalesce (??)](https://wiki.php.net/rfc/isset_ternary)                              | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Comparison (<=>)](https://wiki.php.net/rfc/combined-comparison-operator)                 | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Scalar types](https://wiki.php.net/rfc/scalar_type_hints_v5)                             | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Return types](https://wiki.php.net/rfc/return_types)                                     | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Variable syntax](https://wiki.php.net/rfc/uniform_variable_syntax)                       | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Anonymous classes](https://wiki.php.net/rfc/anonymous_classes)                           | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Keywords as methods](https://wiki.php.net/rfc/context_sensitive_lexer)                   | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Generator "yield from"](https://wiki.php.net/rfc/generator-delegation)                   | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
+| • [Generator return](https://wiki.php.net/rfc/generator-return-expressions)                 | *native* | *native* | *native*  | *native* | *native* | *native* | *native* |
 
 Notes:
 
