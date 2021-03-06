@@ -1,23 +1,23 @@
-XP Compiler supports annotations with [HHVM's attributes syntax](https://docs.hhvm.com/hack/attributes/introduction). Annotations can be placed on types, methods, fields as well as method parameters. 
+XP Compiler supports annotations with PHP 8 attribute syntax. Annotations can be placed on types, methods, fields as well as method parameters. 
 
 ## Basic syntax
 
-The most simple form of an annotation is simply its name as a literal, e.g. `test`. Annotations may have a value, which is enclosed in braces, e.g. `author('Timm Friebe')`. Annotations are surrounded by `<<` and `>>`, and separated by commas.
+The most simple form of an annotation is simply its name as a literal, e.g. `Test`. Annotations may have a value, which is enclosed in braces, e.g. `Author('Timm Friebe')`. Annotations are surrounded by `#[` and `]`, and separated by commas.
 
 ```php
 use unittest\actions\RuntimeVersion;
-use unittest\TestCase;
+use unittest\{Test, Expect, Action};
 use lang\IllegalArgumentException;
 
-<<action(new RuntimeVersion('>=7.0'))>>
-class URLTest extends TestCase {
+#[Action(new RuntimeVersion('>=7.0'))]
+class URLTest {
 
-  <<test>>
+  #[Test]
   public function can_create() {
     new URL('http://url');
   }
 
-  <<test, expect(IllegalArgumentException::class>>
+  #[Test, Expect(IllegalArgumentException::class]
   public function cannot_create_with_malformed_scheme() {
     new URL('http:--');
   }
@@ -43,7 +43,7 @@ Parameter annotations are written inside the parameter list, and before the para
 ```php
 class Synchronize extends Command {
 
-  public function __construct(<<inject(['name' => 'api.url'])>> string $url) {
+  public function __construct(#[Inject(name: 'api.url')] string $url) {
      // …
   }
 }
