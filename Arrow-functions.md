@@ -11,8 +11,8 @@ fn() => expression
 fn() => { statements }
 
 // Return types can be added
-fn(param1, param2, …, paramN): returnType ==> expression
-fn(param1, param2, …, paramN): returnType ==> { statements }
+fn(param1, param2, …, paramN): returnType => expression
+fn(param1, param2, …, paramN): returnType => { statements }
 ```
 
 ## Motivation
