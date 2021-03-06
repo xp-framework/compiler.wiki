@@ -3,6 +3,7 @@ The following table gives an overview of the current implementation status. The 
 | Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  |
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | **Future PHP?**                                                                             |          |          |          |          |          |          |          |
+| • [New in initializers](https://wiki.php.net/rfc/new_in_initializers)                       | ✔(4)    | ✔(4)   | ✔(4)    | ✔(4)    | ✔(4)   | ✔(4)   | ✔(4)    |
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
 | • [Match without expression](https://wiki.php.net/rfc/match_expression_v2#allow_dropping_true) | ✔    | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
 | • [fn with block](https://wiki.php.net/rfc/arrow_functions_v2#multi-statement_bodies)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
@@ -68,3 +69,4 @@ Notes:
 1. *Currently unchecked.*
 2. *Namespaces are resolved by the compiler and emitted fully qualified.*
 3. *Only in the correct order.*
+4. *Except for class constants.*
