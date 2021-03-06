@@ -3,7 +3,7 @@
 XP Compiler compiles future PHP to today's PHP. Kind of like the [Babel](https://babeljs.io/
 ) of the PHP world.
 
-It supports a large set of Hack, PHP 7.3, PHP 7.2, PHP 7.1 and PHP 7.0 but runs on anything >= PHP 5.6. Builtin features from newer PHP versions are translated to work with the currently executing runtime if necessary.
+It supports a large set of Hack, PHP 8.1, PHP 8.0, PHP 7.4, PHP 7.3, PHP 7.2, PHP 7.1 and PHP 7.0 but runs on anything >= PHP 7.0. Builtin features from newer PHP versions are translated to work with the currently executing runtime if necessary.
 
 XP Compiler can be used in two ways: First of all, there is a command line tool, `xp compile`. Second, it plugs into the class loading mechanism and compiles code just in time - providing a seamless experience of writing code, saving, and running PHP.
 
@@ -49,7 +49,7 @@ Explore the [type system](https://github.com/xp-framework/compiler/wiki/Type-sys
 
 ### Annotations
 
-One of the most requested PHP features are annotations - or attributes. XP Compiler supports them using HHVM's attributes syntax:
+One of the most requested PHP features are annotations - or attributes. XP Compiler supports them using PHP 8 attributes syntax:
 
 ```php
 use unittest\Test;
@@ -136,20 +136,9 @@ See also the [Null-safe instance operator](https://docs.hhvm.com/hack/operators/
 
 * * * 
 
-### Operators
-
-Besides the null-safe operator, XP Compiler also supports:
-
-* [Null coalesce](https://wiki.php.net/rfc/isset_ternary) - `??`
-* [Comparison](https://wiki.php.net/rfc/combined-comparison-operator) - `<=>`
-
-These work natively in PHP 7 and above, while being simulated in PHP 5.6
-
-* * * 
-
 ### Trailing commas
 
-Trailing commas are allowed in all places PHP 7.3 supports them:
+Trailing commas are allowed in all places PHP 7.3+ supports them:
 
 * Arrays and maps - this has worked in PHP for a long time
 * Function calls - `$f(1, 2, )`, see [this RFC](https://wiki.php.net/rfc/trailing-comma-function-calls)
@@ -159,7 +148,7 @@ Trailing commas are allowed in all places PHP 7.3 supports them:
 
 ### Anonymous classes
 
-This PHP feature is supported natively in all PHP 7 versions including HHVM, and simulated with the XP class loader in PHP 5.6:
+This PHP feature is supported natively in all PHP 7 versions:
 
 ```php
 $instance= new class() implements Runnable {
@@ -196,7 +185,7 @@ try {
 }
 ```
 
-This [PHP 7.1 feature](https://wiki.php.net/rfc/multiple-catch) is simulated on PHP 7.0 and PHP 5.6. In addition, XP compiler also supports omitting the types in order to catch all exceptions (`try { … } catch ($e) { … }`).
+This [PHP 7.1 feature](https://wiki.php.net/rfc/multiple-catch) is simulated on PHP 7.0. In addition, XP compiler also supports omitting the types in order to catch all exceptions (`try { … } catch ($e) { … }`).
 
 * * * 
 
@@ -225,18 +214,6 @@ Consistent with short array syntax, you can now also use a shorter form of `list
 ```
 
 This was [introduced in PHP 7.1](https://wiki.php.net/rfc/short_list_syntax) and will be rewritten in older PHP versions.
-
-* * * 
-
-### Unicode escapes
-
-This PHP 7.0 feature now also works in PHP 5.6
-
-```php
-$str= "\u{1F602}"; // 😂
-```
-
-See https://wiki.php.net/rfc/unicode_escape
 
 * * * 
 
