@@ -14,7 +14,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    |
 |                                                                                             |          |          |          |          |          |          |         |
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |
-| • [Enumerations](https://wiki.php.net/rfc/enumerations)                                     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       |
+| • [Enumerations](https://wiki.php.net/rfc/enumerations)                                     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
 | • [Octal integer literal notation](https://wiki.php.net/rfc/explicit_octal_notation)        | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       |
 |                                                                                             |          |          |          |          |          |          |          |
 | **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |          |
