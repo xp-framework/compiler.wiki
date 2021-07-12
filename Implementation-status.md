@@ -1,5 +1,3 @@
-https://wiki.php.net/rfc/noreturn_type
-
 The following table gives an overview of the current implementation status. The goal is to have check marks everywhere!
 
 | Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  |
