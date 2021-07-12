@@ -1,3 +1,5 @@
+https://wiki.php.net/rfc/noreturn_type
+
 The following table gives an overview of the current implementation status. The goal is to have check marks everywhere!
 
 | Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  |
@@ -15,6 +17,7 @@ The following table gives an overview of the current implementation status. The 
 |                                                                                             |          |          |          |          |          |          |         |
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |
 | • [First-class callable syntax](https://wiki.php.net/rfc/first_class_callable_syntax)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
+| • [Never return type](https://wiki.php.net/rfc/noreturn_type)                               | ✔(5)    | ✔(5)   | ✔(5)    | ✔(5)    | ✔(5)   | ✔(5)   | *native* |
 | • [Enumerations](https://wiki.php.net/rfc/enumerations)                                     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
 | • [Octal integer literal notation](https://wiki.php.net/rfc/explicit_octal_notation)        | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       |
 |                                                                                             |          |          |          |          |          |          |          |
@@ -72,3 +75,4 @@ Notes:
 2. *Namespaces are resolved by the compiler and emitted fully qualified.*
 3. *Only in the correct order.*
 4. *Except for class constants.*
+5. *Emitted as `void`.*
