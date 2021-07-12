@@ -5,7 +5,6 @@ The following table gives an overview of the current implementation status. The 
 | Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  |
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | **Future PHP?**                                                                             |          |          |          |          |          |          |          |
-| • [New in initializers](https://wiki.php.net/rfc/new_in_initializers)                       | ✔(4)    | ✔(4)   | ✔(4)    | ✔(4)    | ✔(4)   | ✔(4)   | ✔(4)    |
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
 | • [Match without expression](https://wiki.php.net/rfc/match_expression_v2#allow_dropping_true) | ✔    | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
 | • [fn with block](https://wiki.php.net/rfc/arrow_functions_v2#multi-statement_bodies)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      |
@@ -18,6 +17,7 @@ The following table gives an overview of the current implementation status. The 
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |
 | • [First-class callable syntax](https://wiki.php.net/rfc/first_class_callable_syntax)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
 | • [Never return type](https://wiki.php.net/rfc/noreturn_type)                               | ✔(5)    | ✔(5)   | ✔(5)    | ✔(5)    | ✔(5)   | ✔(5)   | *native* |
+| • [New in initializers](https://wiki.php.net/rfc/new_in_initializers)                       | ✔(4)    | ✔(4)   | ✔(4)    | ✔(4)    | ✔(4)   | ✔(4)   | ✔(4)    |
 | • [Enumerations](https://wiki.php.net/rfc/enumerations)                                     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
 | • [Octal integer literal notation](https://wiki.php.net/rfc/explicit_octal_notation)        | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       |
 |                                                                                             |          |          |          |          |          |          |          |
