@@ -1,4 +1,30 @@
-XP Compiler aims to make PHP syntax and features from newer versions run in older runtimes. To achieve this, PHP code is first parsed into an intermediate representation in the form of an abstract syntax tree ([AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)). In the second step, this AST is emitted as code in the respective target runtime using emitters. This generated code can then be loaded and run by the PHP runtime.
+XP Compiler aims to make PHP syntax and features from newer versions run in older runtimes. To achieve this, PHP code is first parsed into an intermediate representation in the form of an abstract syntax tree ([AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)):
+
+```php
+use lang\ast\{Language, Tokens};
+
+$tree= Language::named('PHP')->parse(new Tokens('echo PHP_VERSION;'))->tree();
+
+// lang.ast.ParseTree(source: (string))@{
+//   scope => lang.ast.Scope {
+//     parent => null
+//     package => null
+//     imports => []
+//     types => []
+//   }
+//   children => [lang.ast.nodes.EchoStatement {
+//     kind => "echo"
+//     expressions => [lang.ast.nodes.Literal {
+//       kind => "literal"
+//       expression => "PHP_VERSION"
+//       line => 1
+//     }]
+//     line => 1
+//   }]
+// }
+```
+
+In the second step, this AST is emitted as code in the respective target runtime using emitters. This generated code can then be loaded and run by the PHP runtime.
 
 ## Modes
 
