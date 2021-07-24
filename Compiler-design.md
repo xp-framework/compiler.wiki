@@ -2,8 +2,11 @@ XP Compiler aims to make PHP syntax and features from newer versions run in olde
 
 ```php
 use lang\ast\{Language, Tokens};
+use io\streams\FileInputStream;
 
-$tree= Language::named('PHP')->parse(new Tokens('echo PHP_VERSION;'))->tree();
+// Load language implementation and parse the tokenized code
+$parse= Language::named('PHP')->parse(new Tokens(new FileInputStream('Source.php')));
+echo $parse->tree->toString();
 
 // lang.ast.ParseTree(source: (string))@{
 //   scope => lang.ast.Scope {
@@ -24,7 +27,25 @@ $tree= Language::named('PHP')->parse(new Tokens('echo PHP_VERSION;'))->tree();
 // }
 ```
 
-In the second step, this AST is emitted as code in the respective target runtime using emitters. This generated code can then be loaded and run by the PHP runtime.
+In the second step, this AST is emitted as code in the respective target runtime using emitters. 
+
+```php
+use lang\ast\{Emitter, Result};
+use io\streams\FileOutputStream
+
+$parse= ... // see above
+
+// Load emitter implementation for the given PHP version
+$emit= Emitter::forRuntime('PHP.'.PHP_VERSION)->newInstance();
+foreach ($lang->extensions() as $extension) {
+  $extension->setup($lang, $emit);
+}
+
+// Emit result to a given file
+$emit->emitAll(new Result(new FileOutputStream('Compiled.php')), $parse->stream());
+```
+
+This generated code can then be loaded and run by the PHP runtime.
 
 ## Modes
 
