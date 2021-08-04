@@ -13,6 +13,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    |
 |                                                                                             |          |          |          |          |          |          |         |
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |
+| • [Pure intersection types](https://wiki.php.net/rfc/pure-intersection-types)               | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | *native* |
 | • [First-class callable syntax](https://wiki.php.net/rfc/first_class_callable_syntax)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
 | • [Never return type](https://wiki.php.net/rfc/noreturn_type)                               | ✔(5)    | ✔(5)   | ✔(5)    | ✔(5)    | ✔(5)   | ✔(5)   | *native* |
 | • [New in initializers](https://wiki.php.net/rfc/new_in_initializers)                       | ✔(4)    | ✔(4)   | ✔(4)    | ✔(4)    | ✔(4)   | ✔(4)   | ✔(4)    |
