@@ -1,3 +1,4 @@
+
 The following table gives an overview of the current implementation status. The goal is to have check marks everywhere!
 
 | Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  |
@@ -13,6 +14,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    |
 |                                                                                             |          |          |          |          |          |          |         |
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |
+| • [Readonly properties](https://wiki.php.net/rfc/readonly_properties_v2)                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | *native* |
 | • [Pure intersection types](https://wiki.php.net/rfc/pure-intersection-types)               | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | *native* |
 | • [First-class callable syntax](https://wiki.php.net/rfc/first_class_callable_syntax)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* |
 | • [Never return type](https://wiki.php.net/rfc/noreturn_type)                               | ✔(5)    | ✔(5)   | ✔(5)    | ✔(5)    | ✔(5)   | ✔(5)   | *native* |
