@@ -31,7 +31,7 @@ In the second step, this AST is emitted as code in the respective target runtime
 
 ```php
 use lang\ast\{Emitter, Result};
-use io\streams\FileOutputStream
+use io\streams\FileOutputStream;
 
 $parse= ... // see above
 
