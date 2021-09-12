@@ -6,7 +6,7 @@ use io\streams\FileInputStream;
 
 // Load language implementation and parse the tokenized code
 $parse= Language::named('PHP')->parse(new Tokens(new FileInputStream('Source.php')));
-echo $parse->tree->toString();
+echo $parse->tree()->toString();
 
 // lang.ast.ParseTree(source: (string))@{
 //   scope => lang.ast.Scope {
