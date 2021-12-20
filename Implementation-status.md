@@ -21,7 +21,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Never return type](https://wiki.php.net/rfc/noreturn_type)                               | ✔(5)    | ✔(5)   | ✔(5)    | ✔(5)    | ✔(5)   | ✔(5)   | *native* | *native* |
 | • [New in initializers](https://wiki.php.net/rfc/new_in_initializers)                       | ✔(4)    | ✔(4)   | ✔(4)    | ✔(4)    | ✔(4)   | ✔(4)   | ✔(4)    | ✔(4)    |
 | • [Enumerations](https://wiki.php.net/rfc/enumerations)                                     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* | *native* |
-| • [Octal integer literal notation](https://wiki.php.net/rfc/explicit_octal_notation)        | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       | ✔       |
+| • [Octal integer literal notation](https://wiki.php.net/rfc/explicit_octal_notation)        | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* | *native* |
 |                                                                                             |          |          |          |          |          |          |          |          |
 | **[PHP 8.0](https://wiki.php.net/rfc#php_80)**                                              |          |          |          |          |          |          |          |          |
 | • [Static return type](https://wiki.php.net/rfc/static_return_type)                         |          |          |          |          |          | *native* | *native* | *native* |
