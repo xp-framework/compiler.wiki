@@ -1,4 +1,3 @@
-
 The following table gives an overview of the current implementation status. The goal is to have check marks everywhere!
 
 | Feature                                                                                     | PHP 7.0  | PHP 7.1  | PHP 7.2  | PHP 7.3  | PHP 7.4  | PHP 8.0  | PHP 8.1  | PHP 8.2  |
@@ -13,9 +12,12 @@ The following table gives an overview of the current implementation status. The 
 | • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    |
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    |
 |                                                                                             |          |          |          |          |          |          |         |          |
+| **[PHP 8.2](https://wiki.php.net/rfc#php_82)**                                              |          |          |          |          |          |          |         |          |
+| • [Readonly classes](https://wiki.php.net/rfc/readonly_classes)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       | *native* |
+|                                                                                             |          |          |          |          |          |          |         |          |
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |          |
 | • [Array unpacking with string keys](https://wiki.php.net/rfc/array_unpacking_string_keys)  | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* | *native* |
-| • [Readonly properties](https://wiki.php.net/rfc/readonly_properties_v2)                    | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | *native* | *native* |
+| • [Readonly properties](https://wiki.php.net/rfc/readonly_properties_v2)                    | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* | *native* |
 | • [Pure intersection types](https://wiki.php.net/rfc/pure-intersection-types)               | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | *native* | *native* |
 | • [First-class callable syntax](https://wiki.php.net/rfc/first_class_callable_syntax)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | *native* | *native* |
 | • [Never return type](https://wiki.php.net/rfc/noreturn_type)                               | ✔(5)    | ✔(5)   | ✔(5)    | ✔(5)    | ✔(5)   | ✔(5)   | *native* | *native* |
