@@ -13,6 +13,9 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    |
 |                                                                                             |          |          |          |          |          |          |         |          |
 | **[PHP 8.2](https://wiki.php.net/rfc#php_82)**                                              |          |          |          |          |          |          |         |          |
+| • [True type](https://wiki.php.net/rfc/true-type)                                           | ✔(6)    | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔(6)   | ✔(6)    | *native* |
+| • [False type](https://wiki.php.net/rfc/null-false-standalone-types)                        | ✔(6)    | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔(6)   | ✔(6)    | *native* |
+| • [Null type](https://wiki.php.net/rfc/null-false-standalone-types)                         | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | *native* |
 | • [Readonly classes](https://wiki.php.net/rfc/readonly_classes)                             | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      | ✔       | *native* |
 |                                                                                             |          |          |          |          |          |          |         |          |
 | **[PHP 8.1](https://wiki.php.net/rfc#php_81)**                                              |          |          |          |          |          |          |         |          |
@@ -80,3 +83,4 @@ Notes:
 3. *Only in the correct order.*
 4. *Except for class constants.*
 5. *Emitted as `void`.*
+6. *True and false types emitted as `bool`.*
