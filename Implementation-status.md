@@ -48,7 +48,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Property types](https://wiki.php.net/rfc/typed_properties_v2)                            | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | *native* | *native* | *native* | *native* |
 |                                                                                             |          |          |          |          |          |          |          |          |
 | **[PHP 7.3](https://wiki.php.net/rfc#php_73)**                                              |          |          |          |          |          |          |          |          |
-| • [list() Reference Assignment](https://github.com/xp-framework/compiler/issues/31)         | ✔        | ✔        | ✔    | *native* | *native* | *native* | *native* | *native* |
+| • [list() Reference Assignment](https://wiki.php.net/rfc/list_reference_assignment)         | ✔        | ✔        | ✔    | *native* | *native* | *native* | *native* | *native* |
 | • [Trailing commas in function calls](https://wiki.php.net/rfc/trailing-comma-function-calls) | ✔        | ✔        | ✔  | *native* | *native* | *native* | *native* | *native* |
 |                                                                                             |          |          |          |          |          |          |          |          |
 | **[PHP 7.2](https://wiki.php.net/rfc#php_72)**                                              |          |          |          |          |          |          |          |          |
