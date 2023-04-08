@@ -9,7 +9,7 @@ The following table gives an overview of the current implementation status. The 
 | • [fn with block](https://wiki.php.net/rfc/arrow_functions_v2#multi-statement_bodies)       | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      | ✔       | ✔      |
 |                                                                                             |          |          |          |          |          |          |         |          |          |
 | **[Hack](https://docs.hhvm.com/hack/)**                                                     |          |          |          |          |          |          |         |          |          |
-| • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |  ✔      | ✔       |          |
+| • [Using statement / Disposables](https://docs.hhvm.com/hack/disposables/introduction)      | ✔       | ✔      | ✔       | ✔       | ✔      | ✔      |  ✔      | ✔       | ✔      |
 | • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 |                                                                                             |          |          |          |          |          |          |         |          |          |
@@ -80,7 +80,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Keywords as methods](https://wiki.php.net/rfc/context_sensitive_lexer)                   | *native* | *native* | *native*  | *native* | *native* | *native* | *native* | *native* | *native* |
 | • [Generator "yield from"](https://wiki.php.net/rfc/generator-delegation)                   | *native* | *native* | *native*  | *native* | *native* | *native* | *native* | *native* | *native* |
 | • [Generator return](https://wiki.php.net/rfc/generator-return-expressions)                 | *native* | *native* | *native*  | *native* | *native* | *native* | *native* | *native* | *native* |
-          |
+
 Notes:
 
 1. *Currently unchecked.*
