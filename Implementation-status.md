@@ -15,7 +15,7 @@ The following table gives an overview of the current implementation status. The 
 |                                                                                             |          |          |          |          |          |          |         |          |          |
 | **[PHP 8.3](https://wiki.php.net/rfc#php_83)**                                              |          |          |          |          |          |          |         |          |          |
 | • [Dynamic class constant fetch](https://wiki.php.net/rfc/dynamic_class_constant_fetch)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      | ✔       | *native* |
-| • [Arbitrary static variable initializers](https://wiki.php.net/rfc/arbitrary_static_variable_initializers) | ✔ | ✔ | ✔  | ✔       | ✔      | ✔       | ✔      | ✔       | ✔      |
+| • [Arbitrary static variable initializers](https://wiki.php.net/rfc/arbitrary_static_variable_initializers) | ✔ | ✔ | ✔  | ✔       | ✔      | ✔       | ✔      | ✔       | *native* |
 |                                                                                             |          |          |          |          |          |          |         |          |          |
 | **[PHP 8.2](https://wiki.php.net/rfc#php_82)**                                              |          |          |          |          |          |          |         |          |          |
 | • [True type](https://wiki.php.net/rfc/true-type)                                           | ✔(6)    | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔(6)   | ✔(6)    | *native* | *native* |
