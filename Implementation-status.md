@@ -14,6 +14,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)    | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   |
 |                                                                                             |          |          |          |          |          |          |         |          |          |
 | **[PHP 8.3](https://wiki.php.net/rfc#php_83)**                                              |          |          |          |          |          |          |         |          |          |
+| • [Marking overridden methods](https://wiki.php.net/rfc/marking_overriden_methods)          | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      | ✔       | *native* |
 | • [Dynamic class constant fetch](https://wiki.php.net/rfc/dynamic_class_constant_fetch)     | ✔       | ✔      | ✔       | ✔       | ✔      | ✔       | ✔      | ✔       | *native* |
 | • [Arbitrary static variable initializers](https://wiki.php.net/rfc/arbitrary_static_variable_initializers) | ✔ | ✔ | ✔  | ✔       | ✔      | ✔       | ✔      | ✔       | *native* |
 |                                                                                             |          |          |          |          |          |          |         |          |          |
