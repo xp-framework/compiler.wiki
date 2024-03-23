@@ -3,7 +3,7 @@
 XP Compiler compiles future PHP to today's PHP. Kind of like the [Babel](https://babeljs.io/
 ) of the PHP world.
 
-It supports a large set of Hack, PHP 8.3, PHP 8.2, PHP 8.1, PHP 8.0, PHP 7.4, PHP 7.3, PHP 7.2, PHP 7.1 and PHP 7.0 but runs on anything >= PHP 7.0. Builtin features from newer PHP versions are translated to work with the currently executing runtime if necessary.
+It supports a large set of Hack, PHP 8.3, PHP 8.2, PHP 8.1 and PHP 8.0 but runs on anything >= PHP 7.4. Builtin features from newer PHP versions are translated to work with the currently executing runtime if necessary.
 
 XP Compiler can be used in two ways: First of all, there is a command line tool, `xp compile`. Second, it plugs into the class loading mechanism and compiles code just in time - providing a seamless experience of writing code, saving, and running PHP.
 
