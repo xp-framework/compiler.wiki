@@ -13,6 +13,9 @@ The following table gives an overview of the current implementation status. The 
 | • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |         |          |          |          |
+| **[PHP 8.4](https://wiki.php.net/rfc#php_84)**                                              |          |          |         |          |          |          |
+| • [Property hooks](https://wiki.php.net/rfc/property-hooks)                                 | ✔(6)   | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔(6)   |
+|                                                                                             |          |          |         |          |          |          |
 | **[PHP 8.3](https://wiki.php.net/rfc#php_83)**                                              |          |          |         |          |          |          |
 | • [Typed class constants](https://wiki.php.net/rfc/typed_class_constants)                   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | *native* | *native* |
 | • [Marking overridden methods](https://wiki.php.net/rfc/marking_overriden_methods)          | ✔      | ✔       | ✔      | ✔       | *native* | *native* |
@@ -61,3 +64,4 @@ Notes:
 3. *Except for class constants.*
 4. *Emitted as `void`.*
 5. *True and false types emitted as `bool`.*
+6. *Limited in inheritance due to being emulated, see xp-framework/compiler#166*
