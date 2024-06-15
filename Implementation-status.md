@@ -3,7 +3,6 @@ The following table gives an overview of the current implementation status. The 
 | Feature                                                                                     | PHP 7.4  | PHP 8.0  | PHP 8.1  | PHP 8.2  | PHP 8.3 | PHP 8.4 |
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | ------- | ------- |
 | **Future PHP?**                                                                             |          |          |          |          |         |         |
-| • [new ... without parentheses](https://wiki.php.net/rfc/new_without_parentheses)           | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
 | • [Match without expression](https://wiki.php.net/rfc/match_expression_v2#allow_dropping_true) | ✔   | ✔       | ✔      | ✔       | ✔      | ✔      |
 | • [fn with block](https://wiki.php.net/rfc/arrow_functions_v2#multi-statement_bodies)       | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
@@ -14,6 +13,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |         |          |          |          |
 | **[PHP 8.4](https://wiki.php.net/rfc#php_84)**                                              |          |          |         |          |          |          |
+| • [new ... without parentheses](https://wiki.php.net/rfc/new_without_parentheses)           | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
 | • [Property hooks](https://wiki.php.net/rfc/property-hooks)                                 | ✔(6)   | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔(6)   |
 |                                                                                             |          |          |         |          |          |          |
 | **[PHP 8.3](https://wiki.php.net/rfc#php_83)**                                              |          |          |         |          |          |          |
