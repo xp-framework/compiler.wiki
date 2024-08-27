@@ -13,8 +13,9 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |         |          |          |          |
 | **[PHP 8.4](https://wiki.php.net/rfc#php_84)**                                              |          |          |         |          |          |          |
+| • [Asymmetric visibility](https://wiki.php.net/rfc/asymmetric-visibility-v2)                | ✔(6)   | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔      |
 | • [new ... without parentheses](https://wiki.php.net/rfc/new_without_parentheses)           | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
-| • [Property hooks](https://wiki.php.net/rfc/property-hooks)                                 | ✔(6)   | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔(6)   |
+| • [Property hooks](https://wiki.php.net/rfc/property-hooks)                                 | ✔(6)   | ✔(6)   | ✔(6)    | ✔(6)    | ✔(6)   | ✔      |
 |                                                                                             |          |          |         |          |          |          |
 | **[PHP 8.3](https://wiki.php.net/rfc#php_83)**                                              |          |          |         |          |          |          |
 | • [Typed class constants](https://wiki.php.net/rfc/typed_class_constants)                   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | *native* | *native* |
