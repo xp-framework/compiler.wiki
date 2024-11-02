@@ -3,6 +3,7 @@ The following table gives an overview of the current implementation status. The 
 | Feature                                                                                     | PHP 7.4  | PHP 8.0  | PHP 8.1  | PHP 8.2  | PHP 8.3 | PHP 8.4 |
 | ------------------------------------------------------------------------------------------- | -------- | -------- | -------- | -------- | ------- | ------- |
 | **Future PHP?**                                                                             |          |          |          |          |         |         |
+| • [Support Closures in constant expressions](https://wiki.php.net/rfc/closures_in_const_expr) | ✔    | ✔       | ✔      | ✔       | ✔      | ✔      | 
 | • [Nullable casting](https://wiki.php.net/rfc/nullable-casting)                             | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
 | • [Match without expression](https://wiki.php.net/rfc/match_expression_v2#allow_dropping_true) | ✔   | ✔       | ✔      | ✔       | ✔      | ✔      |
 | • [fn with block](https://wiki.php.net/rfc/arrow_functions_v2#multi-statement_bodies)       | ✔      | ✔       | ✔      | ✔       | ✔      | ✔      |
