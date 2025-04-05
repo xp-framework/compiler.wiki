@@ -25,7 +25,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Typed class constants](https://wiki.php.net/rfc/typed_class_constants)                   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | *native* | *native* | *native* |
 | • [Marking overridden methods](https://wiki.php.net/rfc/marking_overriden_methods)          | ✔      | ✔       | ✔      | ✔       | *native* | *native* | *native* |
 | • [Dynamic class constant fetch](https://wiki.php.net/rfc/dynamic_class_constant_fetch)     | ✔      | ✔       | ✔      | ✔       | *native* | *native* | *native* |
-| • [Arbitrary static variable initializers](https://wiki.php.net/rfc/arbitrary_static_variable_initializers) | ✔ | ✔      | ✔       | *native* | *native* | *native* |
+| • [Arbitrary static variable initializers](https://wiki.php.net/rfc/arbitrary_static_variable_initializers) | ✔ | ✔      | ✔       | *native* | *native* | *native* | *native* |
 |                                                                                             |          |          |         |          |          |          |          |
 | **[PHP 8.2](https://wiki.php.net/rfc#php_82)**                                              |          |          |         |          |          |          |          |
 | • [True type](https://wiki.php.net/rfc/true-type)                                           | ✔(5)   | ✔(5)   | ✔(5)    | *native* | *native* | *native* | *native* |
