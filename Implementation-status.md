@@ -13,6 +13,7 @@ The following table gives an overview of the current implementation status. The 
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |         |          |          |         |          |
 | **[PHP 8.5](https://wiki.php.net/rfc#php_85)**                                              |          |          |         |          |          |         |          |
+| • [Pipe operator v3](https://wiki.php.net/rfc/pipe-operator-v3)                             | ✔    | ✔       | ✔      | ✔       | ✔      | ✔      | ✔       |
 | • [Final Property Promotion](https://wiki.php.net/rfc/final_promotion)                      | ✔    | ✔       | ✔      | ✔       | ✔      | ✔      | ✔       |
 | • [Support Closures in constant expressions](https://wiki.php.net/rfc/closures_in_const_expr) | ✔    | ✔       | ✔      | ✔       | ✔      | ✔      | ✔       |
 |                                                                                             |          |          |         |          |          |         |          |
