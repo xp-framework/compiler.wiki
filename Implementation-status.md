@@ -12,6 +12,9 @@ The following table gives an overview of the current implementation status. The 
 | • [Function types](https://github.com/xp-framework/compiler/wiki/Type-system#functions)     | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)   |
 | • [Array and map types](https://github.com/xp-framework/compiler/wiki/Type-system#arrays)   | ✔(1)   | ✔(1)   | ✔(1)    | ✔(1)    | ✔(1)   | ✔(1)   | ✔(1)   |
 |                                                                                             |          |          |         |          |          |         |          |
+| **[PHP 8.6](https://wiki.php.net/rfc#php_86)**                                              |          |          |         |          |          |         |          |
+| • [Partial Function Application](https://wiki.php.net/rfc/partial_function_application_v2)   ✔      | ✔       | ✔      | ✔       | ✔      | ✔      | ✔      |
+|                                                                                             |          |          |         |          |          |         |          |
 | **[PHP 8.5](https://wiki.php.net/rfc#php_85)**                                              |          |          |         |          |          |         |          |
 | • [Pipe operator v3](https://wiki.php.net/rfc/pipe-operator-v3)                             | ✔    | ✔       | ✔      | ✔       | ✔      | ✔      | *native*  |
 | • [Final Property Promotion](https://wiki.php.net/rfc/final_promotion)                      | ✔    | ✔       | ✔      | ✔       | ✔      | ✔      | ✔       |
